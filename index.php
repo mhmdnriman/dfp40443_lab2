@@ -18,7 +18,12 @@ $workshops = getWorkshops();
 <div class="table-responsive">
 <table class="table table-bordered">
 <thead>
-<tr><th>Kod</th><th>Nama Beng
+  <tr>
+    <th>Kod</th>
+    <th>Nama Bengkel</th>
+    <th>Jam</th>
+    <th>Yuran</th>
+  </tr>
 </thead>
 <tbody>
 <?php foreach ($workshops as $w): ?>
@@ -33,10 +38,6 @@ $workshops = getWorkshops();
 </table>
 </div>
 <p>Jumlah yuran: <?= formatRinggit(totalFee($workshops)) ?></p>
-<?php
-var_dump('5' == 5);   // true — nilai sahaja sama
-var_dump('5' === 5);  // false — nilai dan jenis data berbeza
-?>
 </main>
 </body>
 </html>
